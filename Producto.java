@@ -22,9 +22,9 @@ public abstract class Producto implements Vendible {
      */
     public void mostrarInfo() {
         System.out.println("Producto: " + nombre);
-        System.out.println("Precio base: $" + precio);
+        System.out.printf("Precio base: $%.2f%n", precio);
         System.out.println("Cantidad: " + cantidad);
-        System.out.println("Precio final: $" + calcularPrecioFinal());
+        System.out.printf("Precio final: $%.2f%n", calcularPrecioFinal());
     }
 
     /**
